@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #f2e9d0;
+    font-family: 'Noto Sans', Arial, sans-serif;
+    color: #fff;
+}
+
+#game-container {
+    width: 100vw;
+    height: 100vh;
+}
+
+#game-canvas {
+    display: block;
+}
+
+#ui-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Allows clicks to pass through unless targeting a UI element */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#score {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 1.5em;
+    color: #6b4f28;
+    text-shadow: none;
+}
+
+.screen {
+    background: rgba(255, 248, 230, 0.92);
+    padding: 32px 28px;
+    border-radius: 12px;
+    border: 2px solid #c7a874;
+    box-shadow: 0 8px 24px rgba(199, 168, 116, 0.35);
+    text-align: center;
+    pointer-events: auto; /* Re-enable pointer events for screen elements */
+    backdrop-filter: blur(2px);
+}
+
+.screen h1, .screen h2 {
+    color: #6b4f28;
+    margin: 0 0 8px 0;
+    letter-spacing: 0.5px;
+}
+
+.screen p {
+    color: #6b4f28;
+    font-size: 1.05em;
+    margin: 6px 0 14px 0;
+}
+
+.difficulty-row {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin: 8px 0 10px 0;
+}
+
+.screen button {
+    background-color: #6b4f28;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-top: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.15s ease, transform 0.06s ease;
+    box-shadow: none;
+}
+
+.screen button:hover {
+    background-color: #8a6a3f;
+    transform: translateY(-1px);
+    box-shadow: none;
+}
+
+.screen button.active {
+    outline: 2px solid #c7a874;
+    background-color: #8a6a3f;
+}
+
+.hidden {
+    display: none;
+}
+
+.credit {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #6b4f28;
+}
+.credit a { color: #6b4f28; text-decoration: underline; }
